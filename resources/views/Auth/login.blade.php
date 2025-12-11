@@ -97,6 +97,16 @@
             </button>
         </form>
 
+        <div style="margin: 20px 0; text-align: center; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <p style="width: 100%; font-size: 14px; margin-bottom: 10px;">Quick Access:</p>
+            <a href="{{ route('direct.login.cabarroguis') }}" class="btn login-btn" style="background-color: #2196F3; text-decoration: none; display: inline-block; padding: 10px 20px; border-radius: 5px;">
+                <i class="fas fa-door-open"></i> Login to Cabarroguis
+            </a>
+            <a href="{{ route('direct.login.maddela') }}" class="btn login-btn" style="background-color: #4CAF50; text-decoration: none; display: inline-block; padding: 10px 20px; border-radius: 5px;">
+                <i class="fas fa-door-open"></i> Login to Maddela
+            </a>
+        </div>
+
         <div class="login-footer">
             {{-- Default credentials removed for security. --}}
         </div>

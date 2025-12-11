@@ -1,0 +1,225 @@
+/* General Page Styling */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #007BFF, #00C6FF);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Login Container */
+.login-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 380px;
+    animation: fadeIn 0.5s ease-in-out;
+    text-align: center;
+}
+
+/* Logo Styling */
+.login-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-header img {
+    max-width: 120px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.login-header h1 {
+    margin: 10px 0 5px 0;
+    color: #333;
+    font-size: 24px;
+}
+
+.login-header p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Form Elements */
+.form-group {
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+label {
+    font-size: 14px;
+    color: #555;
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+/* Input Groups */
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+.input-group i {
+    padding: 0 12px;
+    color: #666;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    height: 42px;
+    box-sizing: border-box;
+}
+
+/* Password Wrapper */
+.password-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+.password-wrapper input {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    height: 42px;
+    box-sizing: border-box;
+}
+
+/* Focus effects */
+.input-group:focus-within,
+.password-wrapper:focus-within {
+    border-color: #007BFF;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+
+/* Toggle Button */
+.toggle-btn {
+    background: transparent;
+    color: #007BFF;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0 12px;
+    height: 40px;
+    border: none;
+    border-left: 1px solid #ccc;
+    min-width: 50px;
+    text-align: center;
+}
+
+.toggle-btn:hover {
+    color: #0056b3;
+}
+
+/* Form Options */
+.form-options {
+    margin-bottom: 20px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    color: #555;
+    cursor: pointer;
+}
+
+.checkbox input {
+    margin-right: 8px;
+}
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #007BFF;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.login-btn:hover {
+    background: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* Footer */
+.login-footer {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #666;
+}
+
+.login-footer a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Messages */
+.error-message {
+    background: #ffe5e5;
+    color: #d9534f;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    text-align: left;
+    border-left: 4px solid #d9534f;
+}
+
+.success-message {
+    background: #e6ffed;
+    color: #28a745;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    text-align: left;
+    border-left: 4px solid #28a745;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 20px;
+        margin: 10px;
+    }
+}

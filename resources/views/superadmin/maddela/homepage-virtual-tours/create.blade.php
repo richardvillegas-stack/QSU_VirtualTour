@@ -1,0 +1,76 @@
+@extends('layouts.superadmin')
+
+@section('title', 'Create Homepage Virtual Tour - Maddela')
+
+@section('styles')
+<link rel="stylesheet" href="{{ asset('css/Maddela/SuperAdminMaddelaNavigateTour.css') }}">
+@endsection
+
+@section('content')
+<div class="panel-container">
+    <div class="panel-header">
+        <h1>Create Homepage Virtual Tour</h1>
+        <p>Add a new virtual tour to be displayed on the Maddela homepage</p>
+    </div>
+
+    <div class="panel-actions">
+        <a href="{{ route('superadmin.dashboard') }}" class="panel-btn secondary">
+            <i class="fas fa-arrow-left"></i> Back to Dashboard
+        </a>
+        <a href="{{ route('superadmin.maddela.homepage-virtual-tours.index') }}" class="panel-btn secondary">
+            <i class="fas fa-list"></i> Back to List
+        </a>
+    </div>
+
+    <div class="panel-content">
+        <form action="{{ route('superadmin.maddela.homepage-virtual-tours.store') }}" method="POST" class="admin-form">
+            @csrf
+
+            <div class="form-group">
+                <label for="title">Title *</label>
+                <input type="text" id="title" name="title" value="{{ old('title') }}" required class="form-control">
+                @error('title')
+                    <div class="error-message">{{ $message }}</div>
+                @enderror
+            </div>
+
+            <div class="form-group">
+                <label for="kuula_link">Kuula Link *</label>
+                <input type="url" id="kuula_link" name="kuula_link" value="{{ old('kuula_link') }}" required class="form-control" placeholder="https://kuula.co/...">
+                @error('kuula_link')
+                    <div class="error-message">{{ $message }}</div>
+                @enderror
+                <small class="form-hint">Enter the full Kuula embed URL</small>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description *</label>
+                <textarea id="description" name="description" rows="5" required class="form-control">{{ old('description') }}</textarea>
+                @error('description')
+                    <div class="error-message">{{ $message }}</div>
+                @enderror
+            </div>
+
+            <div class="form-group">
+                <label for="is_active">Status *</label>
+                <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="is_active" name="is_active" value="1" checked>
+                    <label class="custom-control-label" for="is_active">Active (displayed on homepage)</label>
+                </div>
+                @error('is_active')
+                    <div class="error-message">{{ $message }}</div>
+                @enderror
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-save"></i> Create Tour
+                </button>
+                <a href="{{ route('superadmin.maddela.homepage-virtual-tours.index') }}" class="btn btn-secondary">
+                    <i class="fas fa-times"></i> Cancel
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+@endsection
